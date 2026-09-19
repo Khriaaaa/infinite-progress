@@ -1,0 +1,31 @@
+{
+  "id": "infinite-progress",
+  "name": "infinite-progress",
+  "displayName": "无限进步",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 自我学习插件「无限进步」：跨会话持续学习（记忆事实 + 积累技能），内置无限进步方法论提示词，实时显示学习状态。",
+  "descriptionEn": "DeepSeek Harness self-learning plugin: cross-session continuous learning (remember facts + accumulate skills), with built-in infinite-progress methodology and a live learning status bar.",
+  "author": "MinLinking",
+  "authorUrl": "https://github.com/MinLinking",
+  "platform": "all",
+  "harnessVersion": ">=1.0.0",
+  "entry": "index.js",
+  "clientEntry": "client.js",
+  "permissions": [
+    "prompt",
+    "tools",
+    "ui",
+    "local-storage"
+  ],
+  "tags": [
+    "自我学习",
+    "memory",
+    "skills",
+    "continuous-learning",
+    "无限进步",
+    "dsh-plugin",
+    "tools"
+  ],
+  "category": "productivity",
+  "homepage": "https://github.com/MinLinking/infinite-progress"
+}

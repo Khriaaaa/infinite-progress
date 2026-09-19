@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f8cff"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="200" rx="16" fill="#0f1523"/>
+  <text x="60" y="110" font-size="44" font-family="system-ui, sans-serif" font-weight="700" fill="url(#g)">∞ 无限进步</text>
+  <text x="60" y="160" font-size="26" font-family="system-ui, sans-serif" fill="#9aa4bf">跨会话持续学习 — 记忆事实 · 积累技能 · 主动回顾</text>
+</svg>
